@@ -38,12 +38,26 @@
   <TabSocial>Sozial</TabSocial>
   <!-- EN: Log -->
   <TabLog>Logbuch</TabLog>
+  <!-- EN: Animals -->
+  <TabPenAnimals>TODO</TabPenAnimals>
+  <!-- EN: Food -->
+  <TabPenFood>TODO</TabPenFood>
+  <!-- EN: Auto-cut -->
+  <TabPenAutoCut>TODO</TabPenAutoCut>
   <!-- EN: Caravan -->
   <TabFormingCaravan>Karawane</TabFormingCaravan>
   <!-- EN: Contents -->
   <TabTransporterContents>Inhalt</TabTransporterContents>
+  <!-- EN: Travel -->
+  <TabMapPortalContents>TODO</TabMapPortalContents>
   <!-- EN: Contents -->
   <TabCasketContents>Inhalt</TabCasketContents>
+  <!-- EN: Details -->
+  <TabBookContents>TODO</TabBookContents>
+  <!-- EN: Study -->
+  <TabStudyNotesContents>TODO</TabStudyNotesContents>
+  <!-- EN: Auto-cut -->
+  <TabWindTurbineAutoCut>TODO</TabWindTurbineAutoCut>
   
   <!-- Bills tab  -->
   <!-- EN: Add bill -->
@@ -58,7 +72,7 @@
   <BoundWorkerIs>Arbeiter: {1_labelShort}</BoundWorkerIs>
   <!-- EN: Plant -->
   <PlantVerb>Pflanzen</PlantVerb>
-  <!-- EN: Copied bill cannot be pasted here. -->
+  <!-- EN: Copied bill cannot be pasted here -->
   <ClipboardBillNotAvailableHere>Kopiertes Rezept kann hier nicht eingefügt werden.</ClipboardBillNotAvailableHere>
   <!-- EN: Move up -->
   <ReorderBillUpTip>Aufwärts</ReorderBillUpTip>
@@ -74,34 +88,38 @@
   <PasteBillTip>Einfügen</PasteBillTip>
   <!-- EN: can't add more -->
   <PasteBillTip_LimitReached>keine weiteren möglich</PasteBillTip_LimitReached>
+  <!-- EN: Finishes in -->
+  <FinishesIn>TODO</FinishesIn>
 
   <!-- Guest/prisoner tab -->
-  <!-- EN: Resistance remaining -->
+  <!-- EN: Resistance -->
   <RecruitmentResistance>Verbleibender Widerstand</RecruitmentResistance>
-  <!-- EN: Recruitment difficulty -->
-  <RecruitmentDifficulty>Rekrutierungsschwierigkeit</RecruitmentDifficulty>
-  <!-- EN: Recruitment chance -->
-  <RecruitmentChance>Rekrutierungschance</RecruitmentChance>
-  <!-- EN: Recruit difficulty factor: {0}\nMood factor: {1}\nCombined base chance: {2} -->
-  <RecruitmentChanceExplanation>Rekrutierungsschwierigkeitsfaktor: {0}\nStimmungsfaktor: {1}\nKombinierte Grundchance: {2}</RecruitmentChanceExplanation>
-  <!-- EN: \n- - - - - - - - - -\nLast recruitment attempt\nRecruiter: {3}\nNegotiation ability factor: {4}\nOpinion factor: {5} ({6})\nFinal chance for {3}: {7} -->
-  <RecruitmentChanceWithLastRecruiterExplanationPart>\n- - - - - - - - - -\nLetzter Rekrutierungsversuch\nRekrutierer: {3}\nVerhandlungsfähigkeitsfaktor: {4}\nMeinungsfaktor: {5} ({6})\nFinale Chance für {3}: {7}</RecruitmentChanceWithLastRecruiterExplanationPart>
-  <!-- EN: \nResistance reduction: {0} -->
-  <RecruitmentLastRecruiterResistanceReduceExplanationPart>\nWiderstandsreduzierung: {0}</RecruitmentLastRecruiterResistanceReduceExplanationPart>
+  <!-- EN: How much doubt this prisoner has about joining your faction. When this reaches zero, they can be recruited. -->
+  <RecruitmentResistanceDesc>TODO</RecruitmentResistanceDesc>
+  <!-- EN: {0} base resistance -->
+  <RecruitmentResistanceFromPawnKind>TODO</RecruitmentResistanceFromPawnKind>
   <!-- EN: Relations gain on release -->
   <PrisonerReleasePotentialRelationGains>Beziehungsgewinn bei Freilassung</PrisonerReleasePotentialRelationGains>
-  <!-- EN: The faction relations improvement you will get from the prisoner's faction if you release them. This is affected by the prisoner's health and mental condition. -->
+  <!-- EN: The faction goodwill you will get from the prisoner's faction if you release them. This is affected by the prisoner's identity, health, and mental condition. -->
   <PrisonerReleaseRelationGainsDesc>Die Verbesserung der Fraktionsbeziehungen, die du von der Fraktion des Gefangenen bekommst, wenn du ihn freilässt. Diese wird durch die Gesundheit und den psychischen Zustand des Gefangenen beeinflusst.</PrisonerReleaseRelationGainsDesc>
   <!-- EN: Prison break interval -->
   <PrisonBreakMTBDays>Gefängnisausbruchsintervall</PrisonBreakMTBDays>
-  <!-- EN: The mean number of days of time awake between prison break attempts. Affected by mood, mobility and time since the last prison break.\n\nThis number ignores time spent sleeping, so the actual average prison break interval will usually be longer. -->
+  <!-- EN: The average days awake between prison breaks. This is affected by mood, mobility, the number of prison doors, and time since the last prison break.\n\nNote that this does not include time spent asleep. -->
   <PrisonBreakMTBDaysDescription>Die durchschnittliche Anzahl der Tage, die zwischen den Versuchen eines Gefängnisausbruchs liegen (während der Wachphase). Beeinflusst durch Stimmung, Mobilität und Zeit seit dem letzten Gefängnisausbruch.\n\nDiese Zahl ignoriert die mit Schlafen verbrachte Zeit, sodass das tatsächliche durchschnittliche Intervall zwischen den Gefängnisausbrüchen üblicherweise länger ist.</PrisonBreakMTBDaysDescription>
   <!-- EN: Never -->
   <Never>Nie</Never>
   <!-- EN: Not while asleep -->
   <NotWhileAsleep>Nicht beim Schlafen</NotWhileAsleep>
+  <!-- EN: Breaking out now -->
+  <CurrentlyPrisonBreaking>TODO</CurrentlyPrisonBreaking>
+  <!-- EN: Door count -->
+  <FactorForDoorCount>TODO</FactorForDoorCount>
+  <!-- EN: Movement -->
+  <FactorForMovement>TODO</FactorForMovement>
   <!-- EN: Slave price -->
   <SlavePrice>Sklavenpreis</SlavePrice>
+  <!-- EN: The base market value of this slave if sold. -->
+  <SlavePriceDescription>TODO</SlavePriceDescription>
   <!-- EN: Gets food -->
   <GetsFood>Bekommt Essen</GetsFood>
   <!-- EN: Doctors care -->
@@ -112,6 +130,25 @@
   <ShouldTryToRecruit>Versuchen zu Rekrutieren</ShouldTryToRecruit>
   <!-- EN: Considered guilty (expires in {0}) -->
   <ConsideredGuilty>Als schuldig angesehen (läuft in {0} ab)</ConsideredGuilty>
+  <!-- EN: Considered guilty -->
+  <ConsideredGuiltyNoTimer>TODO</ConsideredGuiltyNoTimer>
+  <!-- EN: Last resistance reduction -->
+  <LastRecruitment>TODO</LastRecruitment>
+  <!-- EN: How much {0_nameDef}'s resistance was reduced by {1} when {0_pronoun} was last recruited. -->
+  <LastRecruitmentDescription>TODO</LastRecruitmentDescription>
+  <!-- EN: Opinion of recruiter -->
+  <OpinionOfRecruiter>TODO</OpinionOfRecruiter>
+  <!-- EN: Recruiter negotiation ability -->
+  <RecruiterNegotiationAbility>TODO</RecruiterNegotiationAbility>
+  <!-- EN: Unwavering loyalty -->
+  <NonRecruitable>TODO</NonRecruitable>
+  <!-- EN: This prisoner is so unwaveringly loyal to their home that they refuse to be recruited entirely. -->
+  <NonRecruitableTip>TODO</NonRecruitableTip>
+  <!-- EN: What type of medicine can be given to this prisoner. -->
+  <MedicineQualityDescriptionPrisoner>TODO</MedicineQualityDescriptionPrisoner>
+
+
+
 
   <!-- Medical - general -->
   <!-- EN: Move speed -->
@@ -138,7 +175,7 @@
   <PainLevel>Schmerzen</PainLevel>
   <!-- EN: Injured -->
   <Injured>Verletzt</Injured>
-  <!-- EN: Untended injury -->
+  <!-- EN: untended injury -->
   <UntendedInjury>Unbehandelte Verletzung</UntendedInjury>
   <!-- EN: no health conditions -->
   <NoHealthConditions>keine Beeinträchtigungen</NoHealthConditions>
@@ -158,9 +195,9 @@
   <WontBleedOutSoon>Keine unmittelbare Gefahr</WontBleedOutSoon>
   <!-- EN: Overview -->
   <HealthOverview>Übersicht</HealthOverview>
-  <!-- EN: Operations ({0}) -->
+  <!-- EN: Operations -->
   <MedicalOperationsShort>Operationen ({0})</MedicalOperationsShort>
-  <!-- EN: Modifications ({0}) -->
+  <!-- EN: Modifications -->
   <MedicalOperationsMechanoidsShort>Modifikationen ({0})</MedicalOperationsMechanoidsShort>
   <!-- EN: Medical operations -->
   <MedicalOperations>Medizinische Operationen</MedicalOperations>
@@ -176,17 +213,27 @@
   <SocialInteractionsLower>soziale Interaktion</SocialInteractionsLower>
   <!-- EN: Hunger rate -->
   <HungerRate>Hungerrate</HungerRate>
+  <!-- EN: Food consumption -->
+  <FoodConsumption>TODO</FoodConsumption>
   <!-- EN: Tiredness -->
   <Tiredness>Erschöpfung</Tiredness>
   <!-- EN: Pain -->
   <PainFactor>Schmerz</PainFactor>
   <!-- EN: Prevents infection -->
   <PreventsInfection>Verhindert Infektionen</PreventsInfection>
-  <!-- EN: Self-tend -->
-  <SelfTend>Selbstversorgen</SelfTend>
+  <!-- EN: Allow self-tend -->
+  <AllowSelfTend>TODO</AllowSelfTend>
   <!-- EN: {0} with self-tend enabled will automatically tend to themselves on the spot at {1} the normal efficiency. -->
-  <SelfTendTip>Wenn Selbstversorgen aktiviert ist, wird sich {0} automatisch selbst behandeln. Allerdings nur mit {1} der normalen Effizienz.</SelfTendTip>
-  
+  <AllowSelfTendTip>TODO</AllowSelfTendTip>
+  <!-- EN: death in {0} -->
+  <DeathIn>TODO</DeathIn>
+  <!-- EN: Allow medicine -->
+  <AllowMedicine>TODO</AllowMedicine>
+  <!-- EN: What type of medicine can be given to this person. -->
+  <MedicineQualityDescription>TODO</MedicineQualityDescription>
+  <!-- EN: What type of food can be given to this person. -->
+  <FoodRestrictionDescription>TODO</FoodRestrictionDescription>
+
   <!-- Medical - Body and activities condition -->
   <!-- EN: None -->
   <None>Nichts</None>
@@ -222,28 +269,26 @@
   <Trainability>Trainierbarkeit</Trainability>
   <!-- EN: Requires {0} trainability. -->
   <CannotTrainNotSmartEnough>Benötigte Trainierbarkeit: {0}.</CannotTrainNotSmartEnough>
-  <!-- EN: {1_labelShort} is too small to train this. -->
+  <!-- EN: {0} is too small to train this. -->
   <CannotTrainTooSmall>{1_labelShort} ist zu klein, um das zu lernen.</CannotTrainTooSmall>
 
   <!-- EN: Prerequisite needed: {0} -->
   <TrainingNeedsPrerequisite>Benötigte Voraussetzung: {0}</TrainingNeedsPrerequisite>
   
   <!-- Social tab -->
-  <!-- EN: (no relationships) -->
-  <NoRelationships>(keine Beziehungen)</NoRelationships>
   <!-- EN: Kidnapped -->
   <Kidnapped>Entführt</Kidnapped>
   <!-- EN: Lent to {FACTION_name}, returns in {1} -->
   <Lent>Ausgeliehen an die Fraktion '{FACTION_name}', Rückkehr in {1}</Lent>
   <!-- EN: Missing -->
   <Missing>Vermisst</Missing>
-  <!-- EN: Slave -->
+  <!-- EN: slave -->
   <Slave>Sklave</Slave>
   <!-- EN: Faction leader -->
   <FactionLeader>Fraktionsanführer</FactionLeader>
-  <!-- EN: Opinion of {1_labelShort} -->
+  <!-- EN: Opinion of {0} -->
   <OpinionOf>Meinung von {1_labelShort}</OpinionOf>
-  <!-- EN: {1_labelShort}'s opinion of me -->
+  <!-- EN: {0}'s opinion of me -->
   <SomeonesOpinionOfMe>{1_labelShort}'s Meinung von mir</SomeonesOpinionOfMe>
   <!-- EN: I'm dead -->
   <IAmDead>Ich bin tot</IAmDead>
@@ -285,10 +330,6 @@
   <FormingCaravanStatus_GatheringItems>Sammle Gegenstände</FormingCaravanStatus_GatheringItems>
   <!-- EN: Gathering items (waiting) -->
   <FormingCaravanStatus_GatheringItems_Pause>Sammle Gegenstände (wartend)</FormingCaravanStatus_GatheringItems_Pause>
-  <!-- EN: Gathering slaves -->
-  <FormingCaravanStatus_GatheringSlaves>Sammle Sklaven</FormingCaravanStatus_GatheringSlaves>
-  <!-- EN: Gathering slaves (waiting) -->
-  <FormingCaravanStatus_GatheringSlaves_Pause>Sammle Sklaven (wartend)</FormingCaravanStatus_GatheringSlaves_Pause>
   <!-- EN: Gathering downed people -->
   <FormingCaravanStatus_GatheringDownedPawns>Sammle niedergeschlagene Leute</FormingCaravanStatus_GatheringDownedPawns>
   <!-- EN: Gathering downed people (waiting) -->
@@ -303,9 +344,9 @@
   <CaravanMembers>Mitglieder</CaravanMembers>
   <!-- EN: Animals -->
   <CaravanAnimals>Tiere</CaravanAnimals>
-  <!-- EN: Items to load -->
+  <!-- EN: To load -->
   <ItemsToLoad>Zu beladende Gegenstände</ItemsToLoad>
-  <!-- EN: Loaded items -->
+  <!-- EN: Loaded -->
   <LoadedItems>Aufgeladene Gegenstände</LoadedItems>
   <!-- EN: pack animals -->
   <PackAnimalsCountLower>Lasttiere</PackAnimalsCountLower>
@@ -321,7 +362,7 @@
   <ConfirmRemoveItemDialog>Willst du {0} wirklich entfernen?</ConfirmRemoveItemDialog>
   
   <!-- Quests tab -->
-  <!-- EN: Dismiss this quest and move it to the historical tab.\n\nThe quest can be un-dismissed at any time. Its effects and expiry times will proceed as normal. You won't recieve notifications about dismissed quests. -->
+  <!-- EN: Dismiss this quest and move it to the historical tab.\n\nThe quest can be un-dismissed at any time. Its effects and expiry times will proceed as normal. You won't receive notifications about dismissed quests. -->
   <DismissQuest>Verwirf diese Quest und verschiebe sie in den Historisch-Tab.\n\nDie Quest kann jederzeit wieder aufgenommen werden. Ihre Auswirkungen und Ablaufzeiten verlaufen normal. Du wirst keine Benachrichtigungen über verworfene Quests erhalten.</DismissQuest>
   <!-- EN: Un-dismiss this quest.\n\nThe quest will be returned to the available or active tab, and notifications will be re-enabled. -->
   <UnDismissQuest>Nimm diese Quest wieder auf.\n\nDie Quest wird in den Verfügbar- oder Aktiv-Tab zurückgeschoben, und die Benachrichtigungen werden wieder aktiviert.</UnDismissQuest>
@@ -329,5 +370,95 @@
   <QuestDismissed>Diese Quest ist hier, weil sie verworfen wurde.\n\nDu kannst sie bis zum Ablauf der Frist wieder aufnehmen.</QuestDismissed>
   <!-- EN: Delete this quest and remove it from the quest list forever. -->
   <DeleteQuest>Lösche diese Quest und entferne sie unwiderruflich von der Quest-Liste.</DeleteQuest>
+
+  <!-- Animal pen food tab -->
+  <!-- EN: enclose the pen marker to calculate food information -->
+  <PenFoodTab_NotEnclosed>TODO</PenFoodTab_NotEnclosed>
+
+  <!-- EN: Nutrition stockpiled -->
+  <PenFoodTab_StockpileTotal>TODO</PenFoodTab_StockpileTotal>
+  <!-- EN: The total nutrition of stockpiled food in the pen. -->
+  <PenFoodTab_StockpileTotalDescription>TODO</PenFoodTab_StockpileTotalDescription>
+  <!-- EN: Days to stockpile exhaustion -->
+  <PenFoodTab_StockpileEmptyDays>TODO</PenFoodTab_StockpileEmptyDays>
+  <!-- EN: Nutrition consumption exceeds nutrition growth rate in this pen. The animals will eventually eat all the stockpiled food and starve. -->
+  <PenFoodTab_StockpileEmptyDaysDescription>TODO</PenFoodTab_StockpileEmptyDaysDescription>
+
+  <!-- EN: Animal type -->
+  <PenFoodTab_AnimalType>TODO</PenFoodTab_AnimalType>
+  <!-- EN: Count -->
+  <PenFoodTab_Count>TODO</PenFoodTab_Count>
+  <!-- EN: Today -->
+  <PenFoodTab_CurrentDay>TODO</PenFoodTab_CurrentDay>
+  <!-- EN: nutrition -->
+  <PenFoodTab_Nutrition_Unit>TODO</PenFoodTab_Nutrition_Unit>
+  <!-- EN: per day -->
+  <PenFoodTab_NutritionPerDay_Unit>TODO</PenFoodTab_NutritionPerDay_Unit>
+  <!-- EN: Force display animal... -->
+  <PenFoodTab_AddAnimal>TODO</PenFoodTab_AddAnimal>
+
+  <!-- EN: Nutrition growth -->
+  <PenFoodTab_NaturalNutritionGrowthRate>TODO</PenFoodTab_NaturalNutritionGrowthRate>
+  <!-- EN: Growth per season -->
+  <PenFoodTab_GrowthPerSeason>TODO</PenFoodTab_GrowthPerSeason>
+  <!-- EN: Nutrition consumption -->
+  <PenFoodTab_TotalNutritionConsumptionRate>TODO</PenFoodTab_TotalNutritionConsumptionRate>
+  <!-- EN: The average nutrition provided by edible plants in this pen. -->
+  <PenFoodTab_NaturalNutritionGrowthRateDescription>TODO</PenFoodTab_NaturalNutritionGrowthRateDescription>
+  <!-- EN: The nutrition needed by animals currently in this pen.\n\nTo get more food, expand the pen to cover more wild plant growth, or deliver stockpiled food like haygrass to the pen. -->
+  <PenFoodTab_NutritionConsumptionDescription>TODO</PenFoodTab_NutritionConsumptionDescription>
+  <!-- EN: Note: Plant growth rate varies due to seasons, weather, theft by wild animals, and other factors. These calculations are approximations. -->
+  <PenFoodTab_NaturalNutritionGrowthRateSeasonal>TODO</PenFoodTab_NaturalNutritionGrowthRateSeasonal>
+
+  <!-- EN: Total consumption -->
+  <PenFoodTab_NutritionConsumedPerDay_ColumLabel>TODO</PenFoodTab_NutritionConsumedPerDay_ColumLabel>
+  <!-- EN: The total nutrition that will be consumed each day by each type of animal in this pen. -->
+  <PenFoodTab_NutritionConsumedPerDay_ColumnTooltip>TODO</PenFoodTab_NutritionConsumedPerDay_ColumnTooltip>
+  <!-- EN: Daily consumption per {ANIMALDEF_label} -->
+  <PenFoodTab_NutritionConsumedPerDay>TODO</PenFoodTab_NutritionConsumedPerDay>
+  <!-- EN: each {CONSUMEDAMOUNT} -->
+  <PenFoodTab_NutritionConsumedEachAnimalLabel>TODO</PenFoodTab_NutritionConsumedEachAnimalLabel>
+  <!-- EN: Count that could be supported with no other animals in the pen -->
+  <PenFoodTab_AnimalTypeAnimalCapacity>TODO</PenFoodTab_AnimalTypeAnimalCapacity>
+
+  <!-- EN: Edible now -->
+  <PenFoodTab_EdibleNow>TODO</PenFoodTab_EdibleNow>
+
+  <!-- EN: Auto-cut plants in pen -->
+  <PenAutoCut_EnabledCheckbox>TODO</PenAutoCut_EnabledCheckbox>
+  <!-- EN: Automatically mark certain inedible plants to be cut. This makes room for edible plants to grow, which your animals can then eat.\n\nThis auto-designation happens periodically and only applies to certain plants.\n\nThis only works when the pen is enclosed. -->
+  <PenAutoCut_EnabledCheckboxTip>TODO</PenAutoCut_EnabledCheckboxTip>
+
+  <!-- EN: Pen is not enclosed -->
+  <AutocutUnenclosedPen>TODO</AutocutUnenclosedPen>
+  <!-- EN: Pen is not enclosed now, so auto-cut won't occur. -->
+  <AutocutUnenclosedPenTip>TODO</AutocutUnenclosedPenTip>
+
+  <!-- EN: Auto-cut blocking plants -->
+  <WindTurbineAutoCut_EnabledCheckbox>TODO</WindTurbineAutoCut_EnabledCheckbox>
+  
+  <!-- Study tab  -->
+  <!-- EN: Study progress -->
+  <StudyNotesTab_StudyProgress>TODO</StudyNotesTab_StudyProgress>
+  <!-- EN: Ongoing -->
+  <StudyNotesTab_StudyProgressOngoing>TODO</StudyNotesTab_StudyProgressOngoing>
+  <!-- EN: Completed -->
+  <StudyNotesTab_StudyProgressCompleted>TODO</StudyNotesTab_StudyProgressCompleted>
+  <!-- EN: Toggle study -->
+  <StudyNotesTab_ToggleStudy>TODO</StudyNotesTab_ToggleStudy>
+  <!-- EN: No discoveries yet -->
+  <StudyNotesTab_NoDiscoveries>TODO</StudyNotesTab_NoDiscoveries>
+
+  <!-- UNUSED -->
+  <RecruitmentDifficulty>Rekrutierungsschwierigkeit</RecruitmentDifficulty>
+  <RecruitmentChance>Rekrutierungschance</RecruitmentChance>
+  <RecruitmentChanceExplanation>Rekrutierungsschwierigkeitsfaktor: {0}\nStimmungsfaktor: {1}\nKombinierte Grundchance: {2}</RecruitmentChanceExplanation>
+  <RecruitmentChanceWithLastRecruiterExplanationPart>\n- - - - - - - - - -\nLetzter Rekrutierungsversuch\nRekrutierer: {3}\nVerhandlungsfähigkeitsfaktor: {4}\nMeinungsfaktor: {5} ({6})\nFinale Chance für {3}: {7}</RecruitmentChanceWithLastRecruiterExplanationPart>
+  <RecruitmentLastRecruiterResistanceReduceExplanationPart>\nWiderstandsreduzierung: {0}</RecruitmentLastRecruiterResistanceReduceExplanationPart>
+  <SelfTend>Selbstversorgen</SelfTend>
+  <SelfTendTip>Wenn Selbstversorgen aktiviert ist, wird sich {0} automatisch selbst behandeln. Allerdings nur mit {1} der normalen Effizienz.</SelfTendTip>
+  <NoRelationships>(keine Beziehungen)</NoRelationships>
+  <FormingCaravanStatus_GatheringSlaves>Sammle Sklaven</FormingCaravanStatus_GatheringSlaves>
+  <FormingCaravanStatus_GatheringSlaves_Pause>Sammle Sklaven (wartend)</FormingCaravanStatus_GatheringSlaves_Pause>
 
 </LanguageData>

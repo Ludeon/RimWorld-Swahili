@@ -3,24 +3,40 @@
 
   <!-- EN: Level -->
   <Level>Kiwango</Level>
-  <!-- EN: Progress to next level -->
+  <!-- EN: skill level -->
+  <SkillLevel>TODO</SkillLevel>
+  <!-- EN: Progress to next learned level -->
   <ProgressToNextLevel>Maendeleo kufika kiwango kinachofuata</ProgressToNextLevel>
   <!-- EN: Experience -->
   <Experience>Uzoefu</Experience>
   <!-- EN: Passion -->
   <Passion>Hamu</Passion>
-  <!-- EN: None\n   -Learns {0} -->
+  <!-- EN: No passion -->
   <PassionNone>Hakuna\n   -Hujifunza {0}</PassionNone>
-  <!-- EN: Interested\n   -Learns {0} -->
+  <!-- EN: Passion -->
   <PassionMinor>Nia ya wastani\n   -Hujifunza {0}</PassionMinor>
-  <!-- EN: Burning\n   -Learns {0} -->
+  <!-- EN: Burning passion -->
   <PassionMajor>Nia kali\n   -Hujifunza {0}</PassionMajor>
+  <!-- EN: Learning speed -->
+  <LearningSpeed>TODO</LearningSpeed>
   <!-- EN: Learned max today ({0}/{1}, further learning multiplied by {2}) -->
   <LearnedMaxToday>Kilele cha kujifunza leo ({0}/{1}, mafunzo zaidi zitazidishwa mara {2})</LearnedMaxToday>
+  <!-- EN: Children learn skills by watching adults work and by taking lessons at a lesson desk. -->
+  <ChildrenLearn>TODO</ChildrenLearn>
   <!-- EN: Effects at level {0} -->
   <EffectsAtLevel>Matokeo kwenye kiwango cha {0}</EffectsAtLevel>
   <!-- EN: MAX -->
   <SkillMax>Kilele</SkillMax>
+  <!-- EN: Learned level -->
+  <LearnedLevel>TODO</LearnedLevel>
+  <!-- EN: Negative level adjusted to zero. -->
+  <NegativeLevelAdjustedToZero>TODO</NegativeLevelAdjustedToZero>
+  <!-- EN: Level capped at {0}. -->
+  <LevelCappedAtMax>TODO</LevelCappedAtMax>
+  <!-- EN: {GENE_label} gene -->
+  <GeneLabelWithDesc>TODO</GeneLabelWithDesc>
+  <!-- EN: {TRAITLABEL} trait -->
+  <TraitLabelWithDesc>TODO</TraitLabelWithDesc>
 
   <!-- EN: Barely heard of it -->
   <Skill0>Sifahamu</Skill0>
