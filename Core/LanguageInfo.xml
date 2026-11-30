@@ -3,7 +3,7 @@
   <friendlyNameNative>Kiswahii</friendlyNameNative>
   <friendlyNameEnglish>Swahili</friendlyNameEnglish>
   <canBeTiny>true</canBeTiny>
-  <languageWorkerClass>LanguageWorker_Swahili</languageWorkerClass>
+  <languageWorkerClass>LanguageWorker_English</languageWorkerClass>
   <credits>
     <li Class="CreditRecord_Role">
       <roleKey>Credit_Translator</roleKey>

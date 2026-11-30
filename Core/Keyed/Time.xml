@@ -11,6 +11,11 @@
   <LetterSecond>s</LetterSecond>
   <!-- EN: y -->
   <LetterYear>y</LetterYear>
+  
+  <!-- EN: AM -->
+  <AM>TODO</AM>
+  <!-- EN: PM -->
+  <PM>TODO</PM>
 
   <!-- EN: days -->
   <DaysLower>Masiku</DaysLower>
@@ -86,5 +91,7 @@
   <Lasted>Imedumu</Lasted>
   <!-- EN: occurred {0} ago -->
   <OccurredTimeAgo>ilifanyika {0} zilizopita</OccurredTimeAgo>
+  <!-- EN: {0} ago -->
+  <TimeAgo>TODO</TimeAgo>
   
 </LanguageData>

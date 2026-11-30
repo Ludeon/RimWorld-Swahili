@@ -11,6 +11,24 @@
   <OK>OK</OK>
   <!-- EN: Close -->
   <Close>Schließen</Close>
+  <!-- EN: Accept -->
+  <Accept>TODO</Accept>
+  <!-- EN: Cancel -->
+  <Cancel>TODO</Cancel>
+  <!-- EN: Reset -->
+  <Reset>Zurücksetzen</Reset>
+  <!-- EN: Reset all -->
+  <ResetAll>TODO</ResetAll>
+  <!-- EN: Disable -->
+  <Disable>TODO</Disable>
+  <!-- EN: Modify -->
+  <Modify>TODO</Modify>
+  <!-- EN: Settle here anyway? -->
+  <ConfirmSettle>TODO</ConfirmSettle>
+  <!-- EN: add -->
+  <Add>TODO</Add>
+  <!-- EN: Cannot shoot -->
+  <CannotShoot>TODO</CannotShoot>
   
   <!-- Game updated to new version -->
   <!-- EN: RimWorld has been updated from version {0} to version {1}. -->
@@ -23,6 +41,8 @@
   <GameUpdatedToNewVersionNonSteam>Da es sich hierbei um eine DRM-freie Kopie handelt, kannst du das Spiel in zwei verschiedenen Ordnern installieren, um sowohl die alte als auch neue Version spielen zu können.</GameUpdatedToNewVersionNonSteam>
   <!-- EN: If you wish to continue with the old version, you can opt in using Steam's "Betas" feature.\n\n  1. In the Steam library, right-click RimWorld.\n  2. Click Properties.\n  3. Click the Betas tab.\n  4. Select the version you want from the drop-down menu. -->
   <GameUpdatedToNewVersionSteam>Wenn du mit der alten Version weiterspielen möchtest, musst du die "Betas"-Feature von Steam nutzen.\n\n  1. Öffne die Steam-Bibliothek\n  2. Rechtsklicke auf RimWorld\n  3. Klicke auf Eigenschaften\n  4. Öffne den Tab 'Betas'\n  5. Wähle die gewünschte Version im Dropdown-Menü aus</GameUpdatedToNewVersionSteam>
+  <!-- EN: If you wish to continue with the old version, you can opt in using Steam's "Betas" feature. -->
+  <GameUpdatedToNewVersionSteamController>TODO</GameUpdatedToNewVersionSteamController>
   
   <!-- Recovered from errors caused by mods -->
   <!-- EN: Recovered from incompatible or corrupted mods errors -->
@@ -159,10 +179,32 @@
   <ZoneGainsName>Die Zone heißt jetzt '{0}'.</ZoneGainsName>
   
   <!-- Pawn naming -->
+  <!-- EN: Chosen name is invalid. -->
+  <NameInvalid>TODO</NameInvalid>
   <!-- EN: This person's nickname is now {0}. {PAWN_possessive} title is {PAWN_title}. -->
   <PawnGainsName>Diese Person hört jetzt auf den Spitznamen '{0}'. {PAWN_possessive} Titel ist: '{PAWN_title}'.</PawnGainsName>
   <!-- EN: The animal's name is now {0}. -->
   <AnimalGainsName>Das Tier hört jetzt auf den Namen '{0}'.</AnimalGainsName>
+  <!-- EN: rename person -->
+  <RenamePerson>TODO</RenamePerson>
+  <!-- EN: mother -->
+  <Mother>TODO</Mother>
+  <!-- EN: father -->
+  <Father>TODO</Father>
+  <!-- EN: unknown -->
+  <Unknown>TODO</Unknown>
+  <!-- EN: first name -->
+  <FirstName>TODO</FirstName>
+  <!-- EN: nickname -->
+  <NickName>TODO</NickName>
+  <!-- EN: last name -->
+  <LastName>TODO</LastName>
+  <!-- EN: suggested -->
+  <Suggested>TODO</Suggested>
+  
+  <!-- Choose new wanderers -->
+  <!-- EN: Choose new wanderers -->
+  <ChooseNewWanderers>TODO</ChooseNewWanderers>
 
   <!-- Save game incompatible warning -->
   <!-- EN: Version mismatch -->
@@ -175,8 +217,12 @@
   <FileIncompatibleWarning>Diese Datei basiert auf Version {0}\nAktuell läuft Version {1}\n\nDas Laden dieser Datei kann zu Fehlern und Abstürzen führen.</FileIncompatibleWarning>
   <!-- EN: Mods mismatch -->
   <ModsMismatchWarningTitle>Unterschiedliche Mods</ModsMismatchWarningTitle>
-  <!-- EN: This file was saved with a different set of mods active than those we are currently running. This may or may not cause problems, depending on exactly what these mods do.\n\nFile was saved with (in this order):\n\n{0}\n\nWe are running with (in this order):\n\n{1} -->
+  <!-- EN: This file was saved with a different set of mods active than those we are currently running. This may or may not cause problems, depending on exactly what these mods do. -->
   <ModsMismatchWarningText>Die verwendeten Mods in diesem Spielstand unterscheiden sich von den aktuell aktiven Mods. Je nachdem, was diese Mods machen, kann das zu Problemen führen.\n\nDieser Spielstand wurde mit folgenden Mods gespeichert (in dieser Reihenfolge):\n\n{0}\n\nDerzeit sind aber diese aktiv (in dieser Reihenfolge):\n\n{1}</ModsMismatchWarningText>
+  <!-- EN: No mods have been added or removed, but the order of your mod list has changed. -->
+  <ModsMismatchOrderChanged>TODO</ModsMismatchOrderChanged>
+  <!-- EN: Are you sure you want to load the mod list from this save file? -->
+  <ConfirmLoadSaveList>TODO</ConfirmLoadSaveList>
 
   <!-- Resolution change dialog -->
   <!-- EN: You've changed your screen settings. Do the new ones work okay?\n\nAuto-reverting in {0}... -->
@@ -189,10 +235,26 @@
   <!-- Confirm permanently disable dev mode -->
   <!-- EN: Do you really want to permanently disable development mode on this computer?\n\nThis option is for people who want a pure play experience without the temptation to use development tools to gain advantage in normal play.\n\nDevelopment mode can be re-enabled, but doing so requires manually editing configuration files. You'll need to search the Internet to find out how. -->
   <ConfirmPermanentlyDisableDevMode>Willst du den Entwicklungsmodus auf diesem Computer wirklich permanent deaktivieren?\n\nDiese Option ist für Spieler gedacht, die ein unverfälschtes Spielerlebnis genießen möchten, ohne in Versuchung zu geraten, sich mittels Entwicklungswerkzeuge unfaire Vorteile zu verschaffen.\n\nDer Entwicklungsmodus kann wieder aktiviert werden, allerdings erfordert dies eine manuelle Bearbeitung der Konfigurationsdateien. Weitere Informationen findest du im Internet.</ConfirmPermanentlyDisableDevMode>
-  
+
+  <!-- Confirm reset learning helper -->
+  <!-- EN: Are you sure you want to reset the learning helper?\n\nAll records of which concepts have been learned will be erased and the system will teach everything from scratch. -->
+  <ConfirmResetLearningHelper>TODO</ConfirmResetLearningHelper>
+
+  <!-- Backstory translation restart dialog -->
+  <!-- EN: Backstories are now implemented as a def and all legacy backstory translations have been imported into def translations. The file {0} has been imported and moved to {1}. It can now be deleted.\n\nRestart the game for changes to take effect. -->
+  <RestartAfterImportingLegacyBackstoryTanslations>TODO</RestartAfterImportingLegacyBackstoryTanslations>
+
+  <!-- Game start -->
+  <!-- EN: Must include exactly {SUMMARY} -->
+  <SelectedCharactersMustInclude>TODO</SelectedCharactersMustInclude>
+  <!-- EN: All colonists must be {0} -->
+  <SelectedCharactersMustBeOfAllowedDevelopmentalStages>TODO</SelectedCharactersMustBeOfAllowedDevelopmentalStages>
+  <!-- EN: At least one colonist must be capable of {0} -->
+  <SelectedCharacterMustBeCapableOf>TODO</SelectedCharacterMustBeCapableOf>
+
   <!-- Advanced game start options -->
-  <!-- EN: Warning: You will be landing in a frozen environment. It may be hard or nearly impossible to survive. If you are not intending to face an extreme challenge, choose a different site or season. -->
-  <MapTemperatureDangerWarning>Warnung: Du wirst in einer eisigen Umgebung landen. Die Chance, dort zu überleben, ist ziemlich gering oder nahezu Null. Wähle einen anderen Ort oder eine andere Jahreszeit, wenn du dich nicht dieser extremen Herausforderung stellen willst.</MapTemperatureDangerWarning>
+  <!-- EN: Warning: You will be landing in winter. It may be hard or nearly impossible to survive. If you are not intending to face an extreme challenge, choose a different season. -->
+  <MapWinterWarning>TODO</MapWinterWarning>
   <!-- EN: The game is designed to play on medium map sizes. These sizes provide plenty of space!\n\nLarge map sizes don't just degrade performance - they actually break the game design. The AI will make stupid decisions, and game balance will be badly affected in various ways. These sizes are included for tradition and testing reasons only, please do not use them without a specific reason. -->
   <MapSizePerformanceWarning>Das Spiel ist für mittlere Kartengrößen ausgelegt. Diese Größen bieten reichlich Platz!\n\nGrößere Kartengrößen verschlechtern nicht nur die Leistung - sie gefährden das Spielekonzept. Die KI wird dumme Entscheidungen treffen, und die Spielbalance wird in vielerlei Hinsicht negativ beeinträchtigt. Diese Größen sind nur aus traditionellen und testbezogenen Gründen enthalten. Bitte verwende diese Größen nur, wenn du dir absolut sicher bist.</MapSizePerformanceWarning>
   <!-- EN: Map size -->
@@ -235,7 +297,7 @@
   <CountingProducts>Zähle</CountingProducts>
   <!-- EN: Infinite -->
   <Infinite>Unendlich</Infinite>
-  <!-- EN: Allowed {0} skill: -->
+  <!-- EN: Allowed {0} skill -->
   <AllowedSkillRange>Erlaubter Stufenbereich ({0}):</AllowedSkillRange>
   <!-- EN: incompatible -->
   <IncompatibleLower>inkompatibel</IncompatibleLower>
@@ -250,10 +312,10 @@
   <WorkAmount>Arbeitsaufwand</WorkAmount>
   <!-- EN: Minimum skills: -->
   <MinimumSkills>Benötigt Mindestkenntnisse:</MinimumSkills>
-  <!-- EN: Requires {0} {1} -->
+  <!-- EN: Requires -->
   <BillRequires>Benötigt {0} {1}</BillRequires>
-  <!-- EN: Requires {0} nutrition -->
-  <BillRequiresNutrition>Benötigt {0} Nahrung</BillRequiresNutrition>
+  <!-- EN: nutrition -->
+  <BillNutrition>TODO</BillNutrition>
   <!-- EN: Note: Small-volume ingredients like gold require {0}x as much. -->
   <BillRequiresMayVary>Hinweis: Materialien mit geringem Volumen wie Gold benötigen {0}-mal so viel.</BillRequiresMayVary>
   <!-- EN: This is a small-volume ingredient. This means that each 'unit' is only 1/{0} as much as a normal-volume ingredient. So, to fill the same ingredient requirement, you'll need {0}x as much as usual. -->
@@ -267,7 +329,7 @@
   <PauseWhenSatisfied>Pausieren, wenn Bedingung erfüllt</PauseWhenSatisfied>
   <!-- EN: Unpause at -->
   <UnpauseWhenYouHave>Pause aufheben bei</UnpauseWhenYouHave>
-  <!-- EN: Paused -->
+  <!-- EN: paused -->
   <Paused>Pausiert</Paused>
   <!-- EN: Unpause -->
   <Unpause>Pause aufheben</Unpause>
@@ -282,6 +344,12 @@
   <IncludeFromAll>Überall suchen</IncludeFromAll>
   <!-- EN: Look in {0} -->
   <IncludeSpecific>Suche in {0}</IncludeSpecific>
+  <!-- EN: Stockpiles -->
+  <StockpilePlural>TODO</StockpilePlural>
+  <!-- EN: Shelves -->
+  <ShelfPlural>TODO</ShelfPlural>
+  <!-- EN: Groups -->
+  <GroupPlural>TODO</GroupPlural>
   
   <!-- Info card -->
   <!-- EN: Damage -->
@@ -290,6 +358,18 @@
   <ArmorPenetration>Rüstungsdurchdringung</ArmorPenetration>
   <!-- EN: Armor penetration is the amount of armor this weapon will ignore each time it hits the target.\n\nIf armor penetration is greater than the target's armor, it is as though the target is unarmored. Otherwise, the armor penetration is subtracted from the target's armor. -->
   <ArmorPenetrationExplanation>Rüstungsdurchdringung (RD) ist die Rüstungsmenge, die diese Waffe jedes Mal bei einem Treffer ignoriert.\n\nWenn RD größer als der Rüstungswert des Ziels ist, wird die Rüstung des Ziels komplett ignoriert. Wenn RD kleiner als der Rüstungswert des Ziels ist, wird RD vom Rüstungswert des Ziels abgezogen.</ArmorPenetrationExplanation>
+  <!-- EN: Building damage factor -->
+  <BuildingDamageFactor>TODO</BuildingDamageFactor>
+  <!-- EN: Damage to all buildings is multiplied by this value. -->
+  <BuildingDamageFactorExplanation>TODO</BuildingDamageFactorExplanation>
+  <!-- EN: Building damage factor (impassable) -->
+  <BuildingDamageFactorImpassable>TODO</BuildingDamageFactorImpassable>
+  <!-- EN: Damage to all impassable buildings is multiplied by this value. -->
+  <BuildingDamageFactorImpassableExplanation>TODO</BuildingDamageFactorImpassableExplanation>
+  <!-- EN: Building damage factor (passable) -->
+  <BuildingDamageFactorPassable>TODO</BuildingDamageFactorPassable>
+  <!-- EN: Damage to all passable buildings is multiplied by this value. -->
+  <BuildingDamageFactorPassableExplanation>TODO</BuildingDamageFactorPassableExplanation>
   <!-- EN: Accuracy -->
   <Accuracy>Genauigkeit</Accuracy>
   <!-- EN: Burst shot count -->
@@ -298,6 +378,8 @@
   <WarmupTime>Aufwärmzeit</WarmupTime>
   <!-- EN: Melee warmup -->
   <MeleeWarmupTime>Nahkampfvorbereitungszeit</MeleeWarmupTime>
+  <!-- EN: Aiming time -->
+  <RangedWarmupTime>TODO</RangedWarmupTime>
   <!-- EN: Cooldown -->
   <CooldownTime>Abklingzeit</CooldownTime>
   <!-- EN: Disarmed -->
@@ -334,7 +416,7 @@
   <MinGrowthTemperature>Min. Wachstumstemperatur</MinGrowthTemperature>
   <!-- EN: Max growth temperature -->
   <MaxGrowthTemperature>Max. Wachstumstemperatur</MaxGrowthTemperature>
-  <!-- EN: Plants only grow for part of the day, and only when lit.\n\nThis statistic measures the time the plant needs to spend actually growing to reach full size.\nThe actual real growing time will generally be about twice as long.\nLow temperatures also slow plant growth. -->
+  <!-- EN: Plants only grow for part of the day, and only when lit.\n\nThis statistic measures the time the plant needs to spend actually growing to reach full size.\n\nThe actual real growing time will generally be about twice as long.\nLow temperatures also slow plant growth. -->
   <GrowingTimeDesc>Pflanzen wachsen in der Regel nur, wenn es Tag bzw. hell genug ist.\n\nDieser Wert gibt an, wie lange die Pflanze braucht, um ihre volle Größe zu erlangen. Die tatsächliche Wachstumszeit ist normalerweise fast doppelt so lang. Zu niedrige Temperaturen verlangsamen ebenfalls das Pflanzenwachstum.</GrowingTimeDesc>
   <!-- EN: days -->
   <Days>Tage</Days>
@@ -368,6 +450,8 @@
   <LeatherType>Lederart</LeatherType>
   <!-- EN: Body size -->
   <BodySize>Körpergröße</BodySize>
+  <!-- EN: Growth -->
+  <Growth>TODO</Growth>
   <!-- EN: Recruit difficulty -->
   <RecruitDifficulty>Rekrutierungsschwierigkeit</RecruitDifficulty>
   <!-- EN: Base price -->
@@ -392,12 +476,10 @@
   <WildnessExplanation>Wilde Kreaturen sind naturgemäß schwieriger zu zähmen, zu trainieren und zu handhaben.</WildnessExplanation>
   <!-- EN: Training decay interval -->
   <TrainingDecayInterval>Trainingsverlustintervall</TrainingDecayInterval>
-  <!-- EN: Tameness will never decay. -->
+  <!-- EN: Tameness will never decay for animals of very low wildness. -->
   <TamenessWillNotDecay>Diese Kreatur bleibt für immer zahm.</TamenessWillNotDecay>
-  <!-- EN: Animal filth rate -->
-  <AnimalFilthRate>Tierverschmutzungsrate</AnimalFilthRate>
-  <!-- EN: Animals produce filth when moving around on constructed floors.\n\nThis is the average amount of such filth produced per {0} cells walked by this creature.\n\nLarger or less pet-like animals produce more filth. -->
-  <AnimalFilthRateExplanation>Tiere erzeugen Schmutz, wenn sie auf künstlichem Boden herumlaufen.\n\nDieser Wert repräsentiert die durchschnittliche Menge solchen Schmutzes pro {0} Zellen, über die diese Kreatur läuft.\n\nGrößere oder weniger haustierähnliche Tiere erzeugen mehr Schmutz.</AnimalFilthRateExplanation>
+  <!-- EN: Tameness will never decay for animals that can be kept behind fences. -->
+  <TamenessWillNotDecayFenceBlocked>TODO</TamenessWillNotDecayFenceBlocked>
   <!-- EN: Time -->
   <TimeRecordsCategory>Zeit</TimeRecordsCategory>
   <!-- EN: Misc -->
@@ -416,8 +498,12 @@
   <ToleranceFallRate>Toleranzrückgangsrate</ToleranceFallRate>
   <!-- EN: New addiction min tolerance -->
   <MinimumToleranceForAddiction>Mindesttoleranz für neue Sucht</MinimumToleranceForAddiction>
-  <!-- EN: Safe dose interval -->
+  <!-- EN: Safe dose interval for adults -->
   <SafeDoseInterval>Sicheres Intervall für Dosiseinnahme</SafeDoseInterval>
+  <!-- EN: age {0}-{1} -->
+  <AgeXToY>TODO</AgeXToY>
+  <!-- EN: age {0}+ -->
+  <AgePlus>TODO</AgePlus>
   <!-- EN: New addiction chance -->
   <Addictiveness>Chance einer neuen Sucht</Addictiveness>
   <!-- EN: Addiction initial severity -->
@@ -442,6 +528,10 @@
   <NeverSafe>Nie sicher</NeverSafe>
   <!-- EN: {0} / day -->
   <PerDay>{0} / Tag</PerDay>
+  <!-- EN: {0} / hour -->
+  <PerHour>TODO</PerHour>
+  <!-- EN: {0} XP / hour -->
+  <XpPerHour>TODO</XpPerHour>
   <!-- EN: Pack animal -->
   <PackAnimal>Lasttier</PackAnimal>
   <!-- EN: Whether this animal is appropriate to use to carry items in a caravan over long distances. -->
@@ -466,7 +556,7 @@
   <NuzzleIntervalExplanation>Wie oft ein Tier im Durchschnitt freundliche Kolonisten berührt.\n\nEin Zeichen der Zuneigung, das von vielen Tierarten praktiziert wird. Einige benutzen dafür ihre Nase oder Schnauze, andere wiederum ihren kompletten Körper.\nDie meisten Menschen finden das niedlich und sind vorübergehend gut gelaunt.</NuzzleIntervalExplanation>
   <!-- EN: Revenge chance on harm -->
   <HarmedRevengeChance>Rache bei Verletzung</HarmedRevengeChance>
-  <!-- EN: The chance this creature seeks revenge upon being harmed by an attacker at rifle range.\n\nThis chance increases if the attacker is closer. If attacked at very close range, the chance is three times greater.\nThis chance is applied each time damage is taken, so slower-firing, higher-damage weapons are less likely to trigger it.\nTo minimize the chance of a creature seeking revenge, attack it from rifle range with a slow-firing weapon. -->
+  <!-- EN: The chance this creature will attack when harmed.\n\nThis chance increases up to three times if the attacker is closer.\n\nThis chance is applied each time damage is taken. This means that slower-firing, higher-damage weapons are less likely to trigger it while hunting. -->
   <HarmedRevengeChanceExplanation>Die Chance, dass diese Kreatur sich rächt, wenn sie von einem Angreifer in Schussweite verletzt wird.\n\nDiese Chance erhöht sich, wenn der Angreifer näherkommt. Wenn die Kreatur auf sehr kurze Distanz angegriffen wird, ist die Chance drei Mal so hoch.\nDiese Chance gilt jedes Mal, wenn die Kreatur Schaden erleidet, daher ist es ratsam, Waffen zu verwenden, die langsam schießen, eine hohe Reichweite haben und hohen Schaden anrichten.</HarmedRevengeChanceExplanation>
   <!-- EN: Revenge chance on tame fail -->
   <TameFailedRevengeChance>Rache bei missglückter Zähmung</TameFailedRevengeChance>
@@ -478,8 +568,10 @@
   <TrapArmorPenetration>Rüstungsdurchdringung</TrapArmorPenetration>
   <!-- EN: Rearm cost -->
   <RearmCost>Wiederbewaffnungskosten</RearmCost>
-  <!-- EN: Resources needed to rearm this turret (affected by difficulty). -->
+  <!-- EN: Resources needed to rearm this turret -->
   <RearmCostExplanation>Benötigte Ressourcen, um diesen Turm wieder einsatzbereit zu machen (abhängig vom Schwierigkeitsgrad).</RearmCostExplanation>
+  <!-- EN: affected by difficulty -->
+  <RearmCostExplanationDifficulty>TODO</RearmCostExplanationDifficulty>
   <!-- EN: Shots before rearm -->
   <ShotsBeforeRearm>Schüsse bis Wiederbewaffnung</ShotsBeforeRearm>
   <!-- EN: How many shots this turret can fire before it has to be rearmed. -->
@@ -506,7 +598,7 @@
   <MeditationFocuses>Meditationsfokustypen</MeditationFocuses>
   <!-- EN: Unlocks meditation focus types -->
   <MeditationFocusesUnlocked>Schaltet Meditationsfokustypen frei</MeditationFocusesUnlocked>
-  <!-- EN: The types of meditation focus this person can use. When meditating, a person can focus on an obejct to boost their psyfocus gain - but only if that object offers a focus type they can use. Each person's meditation types are determined by their background, traits, social position, and so on. -->
+  <!-- EN: The types of meditation focus this person can use. When meditating, a person can focus on an object to boost their psyfocus gain - but only if that object offers a focus type they can use. Each person's meditation types are determined by their background, traits, social position, and so on. -->
   <MeditationFocusesPawnDesc>Die Meditationsfokustypen, die diese Person verwenden kann. Beim Meditieren kann sich eine Person auf ein Objekt konzentrieren, um ihren Psyfokusgewinn zu steigern - aber nur, wenn dieses Objekt einen für sie geeigneten Fokustyp bietet. Die Meditationstypen jeder Person werden durch ihren Hintergrund, Merkmale, soziale Stellung usw. bestimmt.</MeditationFocusesPawnDesc>
   <!-- EN: The types of meditation focus this object offers. A meditating person can focus on this object to boost their psyfocus gain, but only if they are able to use one of its meditation types. Each person can use different meditation types depending on their background, traits, social position, and so on. -->
   <MeditationFocusesDesc>Die Meditationsfokustypen, die dieses Objekt bietet. Eine meditierende Person kann sich auf dieses Objekt konzentrieren, um ihren Psyfokusgewinn zu steigern - aber nur, wenn sie in der Lage ist, einen dieser Meditationstypen zu nutzen. Jede Person kann je nach ihrem Hintergrund, ihren Merkmalen, ihrer sozialen Stellung usw. verschiedene Meditationstypen verwenden.</MeditationFocusesDesc>
@@ -522,6 +614,8 @@
   <MeditationFocusEnabledByAdulthood>folgenden Beruf hat</MeditationFocusEnabledByAdulthood>
   <!-- EN: has trait -->
   <MeditationFocusEnabledByTrait>folgendes Merkmal hat</MeditationFocusEnabledByTrait>
+  <!-- EN: has health condition -->
+  <MeditationFocusEnabledByHediff>TODO</MeditationFocusEnabledByHediff> 
   <!-- EN: does not have trait -->
   <MeditationFocusDisabledByTrait>folgendes Merkmal nicht hat</MeditationFocusDisabledByTrait>
   <!-- EN: Enables meditation focus types -->
@@ -542,6 +636,8 @@
   <TraderCount>Wie viel von dieser Ware der Händler hat.</TraderCount>
   <!-- EN: Accept -->
   <AcceptButton>Akzeptieren</AcceptButton>
+  <!-- EN: Load selected -->
+  <LoadSelected>TODO</LoadSelected>
   <!-- EN: Reset -->
   <ResetButton>Zurücksetzen</ResetButton>
   <!-- EN: Cancel -->
@@ -588,6 +684,16 @@
   <YourNegotiatorBonus>Dein Verhandlungsbonus</YourNegotiatorBonus>
   <!-- EN: Trading with faction base bonus -->
   <TradeWithFactionBaseBonus>Handel-mit-Fraktion-Grundbonus</TradeWithFactionBaseBonus>
+  <!-- EN: Joins as slave -->
+  <JoinsAsSlave>TODO</JoinsAsSlave>
+  <!-- EN: Joins as colonist -->
+  <JoinsAsColonist>TODO</JoinsAsColonist>
+  <!-- EN: If purchased, this person will join your colony as a slave. -->
+  <JoinsAsSlaveDesc>TODO</JoinsAsSlaveDesc> <!--  -->
+  <!-- EN: If purchased, this person will join your colony as a colonist. -->
+  <JoinsAsColonistDesc>TODO</JoinsAsColonistDesc>
+  <!-- EN: Trading drugs bonus -->
+  <TradingDrugsBonus>TODO</TradingDrugsBonus>
   <!-- EN: minimum -->
   <minimum>minimum</minimum>
   <!-- EN: Final price -->
@@ -598,6 +704,8 @@
   <TradeModeTip>Zurück zum Handelsmodus.</TradeModeTip>
   <!-- EN: {FACTION_name} is not willing to send a caravan because {NEGOTIATOR_nameDef} lacks the required title of {TITLE}. -->
   <TradeCaravanRequestDeniedDueTitle>Die Fraktion '{FACTION_name}' weigert sich, eine Karawane zu entsenden, weil {NEGOTIATOR_nameDef} {NEGOTIATOR_gender ? kein : keine} {TITLE} oder höher ist.</TradeCaravanRequestDeniedDueTitle>
+  <!-- EN: {FACTION_name} is not willing to send an orbital trader because {NEGOTIATOR_nameDef} lacks the required title of {TITLE}. -->
+  <OrbitalTradeRequestDeniedDueTitle>TODO</OrbitalTradeRequestDeniedDueTitle>
 
   <!-- Sellable items -->
   <!-- EN: Things this trader will buy -->
@@ -611,15 +719,31 @@
   <!-- EN: Creatures -->
   <PawnsTabShort>Kreaturen</PawnsTabShort>
   
+  <!-- Select caravan settlement -->
+  <!-- EN: Select colony to send caravan -->
+  <SelectCaravanOrigin>TODO</SelectCaravanOrigin> 
+  <!-- EN: Send a caravan from {0}. -->
+  <SelectCaravanDesc>TODO</SelectCaravanDesc> 
+  <!-- EN: Colonists -->
+  <SelectCaravanColonists>TODO</SelectCaravanColonists>
+  
   <!-- Form caravan -->
   <!-- EN: Form caravan -->
   <FormCaravan>Erstelle Karawane</FormCaravan>
+  <!-- EN: Send -->
+  <Send>TODO</Send>
   <!-- EN: Number available to send with the caravan. -->
   <FormCaravanColonyThingCountTip>Verfügbare Anzahl, die der Karawane bereitgestellt werden kann.</FormCaravanColonyThingCountTip>
+  <!-- EN: Number available to transport. -->
+  <TransporterColonyThingCountTip>TODO</TransporterColonyThingCountTip>
+  <!-- EN: Number available to transfer. -->
+  <TransferMapPortalColonyThingCountTip>TODO</TransferMapPortalColonyThingCountTip>
   <!-- EN: People and animals -->
   <PawnsTab>Personen und Tiere</PawnsTab>
   <!-- EN: Items -->
   <ItemsTab>Waren</ItemsTab>
+  <!-- EN: Travel supplies -->
+  <TravelSupplies>TODO</TravelSupplies>
   <!-- EN: You must assign at least one non-downed colonist. -->
   <CaravanMustHaveAtLeastOneColonist>Du musst mindestens einen Kolonisten zuweisen, der bei vollem Bewusstsein ist.</CaravanMustHaveAtLeastOneColonist>
   <!-- EN: The chosen exit location ({0}) is inaccessible. -->
@@ -628,8 +752,8 @@
   <CaravanCouldNotFindPackingSpot>Kann keinen gültigen Ort zum Packen finden. Stelle sicher, dass der Ausstiegspunkt ({0}) erreichbar ist.</CaravanCouldNotFindPackingSpot>
   <!-- EN: Warning: Some of the assigned colonists are unable to reach the exit location ({0}). -->
   <CaravanCouldNotFindReachableExitSpot>Warnung: Einige der zugewiesenen Kolonisten können den Ausstiegspunkt ({0}) nicht erreichen.</CaravanCouldNotFindReachableExitSpot>
-  <!-- EN: {1_labelShort} is unreachable by any of the assigned colonists. -->
-  <CaravanPawnIsUnreachable>{1_labelShort} ist für keinen der zugewiesenen Kolonisten erreichbar.</CaravanPawnIsUnreachable>
+  <!-- EN: {1_labelShort} is unable to reach the packing spot or the exit location when led by any of the assigned colonists. -->
+  <CaravanRoamerCannotReachSpots>TODO</CaravanRoamerCannotReachSpots>
   <!-- EN: None of the assigned colonists are able to reach the {0}. -->
   <CaravanItemIsUnreachableSingle>Keiner der zugewiesenen Kolonisten kann {0} erreichen.</CaravanItemIsUnreachableSingle>
   <!-- EN: None of the assigned colonists are able to reach {0}x {1}. -->
@@ -652,6 +776,8 @@
   <DaysWorthOfFoodTooltip_OnlyFirstWaypoint>(nur der erste Wegpunkt wird berücksichtigt)</DaysWorthOfFoodTooltip_OnlyFirstWaypoint>
   <!-- EN: Your caravan only has {0} days worth of food and will become hungry quickly. -->
   <DaysWorthOfFoodWarningDialog>Deine Karawanenmitglieder haben nur Nahrung für {0} Tage und werden bald hungern.</DaysWorthOfFoodWarningDialog>
+  <!-- EN: Some peoples' diets don't allow most of the food in your caravan. If they're forced to eat it due to hunger, they will become unhappy. -->
+  <DaysWorthOfFoodDietWarningDialog>TODO</DaysWorthOfFoodDietWarningDialog>
   <!-- EN: Your caravan has no food and will become hungry very quickly. -->
   <DaysWorthOfFoodWarningDialog_NoFood>Deine Karawanenmitglieder haben keine Nahrung und werden sehr bald hungern.</DaysWorthOfFoodWarningDialog_NoFood>
   <!-- EN: The average amount of food per day your people will forage. This value will change as you travel across biomes with different forage yield rates. -->
@@ -712,13 +838,19 @@
   <AnimalsSection>Tiere</AnimalsSection>
   <!-- EN: Choose route -->
   <ChooseRouteButton>Route wählen</ChooseRouteButton>
+  <!-- EN: Change route -->
+  <ChangeRouteButton>TODO</ChangeRouteButton>
   <!-- EN: Abandon -->
   <AbandonButton>Aufgeben</AbandonButton>
   <!-- EN: Movement speed -->
   <CaravanMovementSpeed>Bewegungsgeschwindigkeit</CaravanMovementSpeed>
   <!-- EN: tiles/day -->
   <TilesPerDay>Felder/Tag</TilesPerDay>
-  <!-- EN: Movement speed depends on the average speed of all people and animals, carried mass, and terrain movement difficulty. -->
+  <!-- EN: None - too heavy -->
+  <TilesPerDayImmobile>TODO</TilesPerDayImmobile>
+  <!-- EN: None -->
+  <TilesPerDayImmobileShort>TODO</TilesPerDayImmobileShort>
+  <!-- EN: Movement speed depends on carried mass, ridden animals, and terrain movement difficulty. -->
   <CaravanMovementSpeedTip>Die Bewegungsgeschwindigkeit ist abhängig davon, wie schnell alle Personen und Tiere durchschnittlich sind, wie schwer die Karawane ist und wie unwegsam das Gelände ist.</CaravanMovementSpeedTip>
   <!-- EN: Animals will be able to graze -->
   <AnimalsWillBeAbleToGraze>Tiere sind fähig zu grasen</AnimalsWillBeAbleToGraze>
@@ -742,6 +874,10 @@
   <FactionType>Fraktionstyp</FactionType>
   <!-- EN: Total body size -->
   <TotalBodySize>Gesamtkörpergröße</TotalBodySize>
+  <!-- EN: Automatically select travel supplies -->
+  <AutomaticallySelectTravelSupplies>TODO</AutomaticallySelectTravelSupplies>
+  <!-- EN: This animal is sick. It is suffering from the following illnesses -->
+  <CaravanAnimalSick>TODO</CaravanAnimalSick>
 
   <!-- Split caravan -->
   <!-- EN: Split caravan -->
@@ -778,6 +914,8 @@
   <TransporterItemIsUnreachableMulti>Es existiert kein Weg zwischen {0}x {1} und den Transportkapseln.</TransporterItemIsUnreachableMulti>
   <!-- EN: There is no path between the shuttle and {0}x {1}. -->
   <TransporterSingleItemIsUnreachableMulti>Es existiert kein Weg zwischen {0}x {1} und dem Shuttle.</TransporterSingleItemIsUnreachableMulti>
+  <!-- EN: Only {0} colonists maximum allowed. -->
+  <TransporterSingleTooManyColonists>TODO</TransporterSingleTooManyColonists>
   
   <!-- Comms -->
   <!-- EN: Social skill: {0} -->
@@ -788,6 +926,8 @@
   <ResearchFinished>Forschung abgeschlossen: {0}</ResearchFinished>
   <!-- EN: Research Screen -->
   <ResearchScreen>Forschungsmenü</ResearchScreen>
+  <!-- EN: By researching {0} you have discovered the {1} research project. -->
+  <ResearchUnknownProjectRevealed>TODO</ResearchUnknownProjectRevealed>
   
   <!--HistoryUpload-->
   <!-- EN: Do you want to upload your gameplay data records to RimWorld server in order to help developers balance the game? If you agree, your data will be uploaded every {0} days (and in some other rare cases like the end of the game). Privacy preferences can be changed later in the options menu. -->
@@ -803,56 +943,62 @@
   <!-- EN: Do not upload this time, ask me later -->
   <HistoryUploadNoOnce>Dieses Mal nicht, aber frag mich später noch einmal.</HistoryUploadNoOnce>
   
+  <!-- Policies -->
+  <!-- EN: Available policies -->
+  <AvailablePolicies>TODO</AvailablePolicies>
+  <!-- EN: Unnamed -->
+  <UnnamedPolicy>TODO</UnnamedPolicy>
+  <!-- EN: New... -->
+  <NewPolicy>TODO</NewPolicy>
+  <!-- EN: Invalid policy name -->
+  <InvalidName>TODO</InvalidName>
+  <!-- EN: Delete the selected policy. -->
+  <DeletePolicyTip>TODO</DeletePolicyTip>
+  <!-- EN: Create a duplicate of the selected policy. -->
+  <DuplicatePolicyTip>TODO</DuplicatePolicyTip>
+  <!-- EN: Rename this policy. -->
+  <RenamePolicyTip>TODO</RenamePolicyTip>
+  <!-- EN: Make this policy the default policy given to new colonists. -->
+  <DefaultPolicyTip>TODO</DefaultPolicyTip>
+  <!-- EN: Are you sure you want to delete the policy: {0}? -->
+  <DeletePolicyConfirm>TODO</DeletePolicyConfirm>
+  <!-- EN: Delete -->
+  <DeletePolicyConfirmButton>TODO</DeletePolicyConfirmButton>
+  <!-- EN: No policy selected -->
+  <NoPolicySelected>TODO</NoPolicySelected>
+  
   <!-- Outfit management -->
-  <!-- EN: Outfit -->
-  <Outfit>Outfit</Outfit>
-  <!-- EN: Select outfit... -->
-  <SelectOutfit>Outfit auswählen...</SelectOutfit>
-  <!-- EN: New outfit -->
-  <NewOutfit>Outfit erstellen</NewOutfit>
-  <!-- EN: Delete outfit... -->
-  <DeleteOutfit>Outfit löschen...</DeleteOutfit>
-  <!-- EN: Outfit is in use by {0}. -->
+  <!-- EN: Apparel policies -->
+  <ApparelPolicyTitle>TODO</ApparelPolicyTitle>
+  <!-- EN: Create and manage templates for controlling what apparel items colony members can wear. -->
+  <ApparelPolicyTip>TODO</ApparelPolicyTip>
+  <!-- EN: Apparel policy -->
+  <ApparelPolicy>TODO</ApparelPolicy>
+  <!-- EN: Apparel policy is in use by {0}. -->
   <OutfitInUse>Outfit wird von {0} benutzt.</OutfitInUse>
-  <!-- EN: No outfit selected -->
-  <NoOutfitSelected>Kein Outfit ausgewählt</NoOutfitSelected>
   
   <!-- Drug policy management -->
+  <!-- EN: Drug policies -->
+  <DrugPolicyTitle>TODO</DrugPolicyTitle>
+  <!-- EN: Create and manage templates for controlling which drugs your colonists are allowed to consume. -->
+  <DrugPolicyTip>TODO</DrugPolicyTip>
   <!-- EN: Drug policy -->
   <DrugPolicy>Drogenrichtlinie</DrugPolicy>
-  <!-- EN: Select policy... -->
-  <SelectDrugPolicy>Richtlinie auswählen...</SelectDrugPolicy>
-  <!-- EN: New policy -->
-  <NewDrugPolicy>Richtlinie erstellen</NewDrugPolicy>
-  <!-- EN: Delete policy... -->
-  <DeleteDrugPolicy>Richtlinie löschen...</DeleteDrugPolicy>
   <!-- EN: Drugs policy is in use by {0}. -->
   <DrugPolicyInUse>Drogenrichtlinie wird von {0} verwendet.</DrugPolicyInUse>
   <!-- EN: Food restriction is in use by {0}. -->
   <FoodRestrictionInUse>Ernährungsplan wird von {0} verwendet.</FoodRestrictionInUse>
-  <!-- EN: Social drugs -->
-  <SocialDrugs>Soziale Drogen</SocialDrugs>
-  <!-- EN: No drugs -->
-  <NoDrugs>Keine Drogen</NoDrugs>
-  <!-- EN: One drink per day -->
-  <OneDrinkPerDay>Ein Getränk pro Tag</OneDrinkPerDay>
-  <!-- EN: Unrestricted -->
-  <Unrestricted>Uneingeschränkt</Unrestricted>
-  <!-- EN: No drug policy selected -->
-  <NoDrugPolicySelected>Keine Drogenrichtlinie ausgewählt</NoDrugPolicySelected>
   <!-- EN: Add drug... -->
   <AddDrug>Droge hinzufügen...</AddDrug>
   <!-- EN: Drug -->
   <DrugColumnLabel>Droge</DrugColumnLabel>
-  <!-- EN: Usage -->
-  <DrugUsageColumnLabel>Nutzung</DrugUsageColumnLabel>
   <!-- EN: Frequency -->
   <FrequencyColumnLabel>Häufigkeit</FrequencyColumnLabel>
   <!-- EN: Only if mood below -->
   <MoodThresholdColumnLabel>Nur wenn Stimmung unter</MoodThresholdColumnLabel>
   <!-- EN: Only if recreation below -->
   <JoyThresholdColumnLabel>Nur wenn Entspannung unter</JoyThresholdColumnLabel>
-  <!-- EN: Take to inventory -->
+  <!-- EN: Keep in inventory -->
   <TakeToInventoryColumnLabel>Ins Inventar legen</TakeToInventoryColumnLabel>
   <!-- EN: (no drugs) -->
   <NoDrugsBrackets>(keine Drogen)</NoDrugsBrackets>
@@ -868,8 +1014,6 @@
   <DeleteDrugTooltip>Diese Droge löschen.</DeleteDrugTooltip>
   <!-- EN: The name of a drug. -->
   <DrugNameColumnDesc>Der Name der Droge.</DrugNameColumnDesc>
-  <!-- EN: How the drug is allowed to be used. -->
-  <DrugUsageColumnDesc>Wie die Droge verwendet werden darf.</DrugUsageColumnDesc>
   <!-- EN: How often the colonists should try to take this drug. -->
   <FrequencyColumnDesc>Wie oft ein Kolonist versuchen soll, diese Droge zu konsumieren.</FrequencyColumnDesc>
   <!-- EN: The colonists will take this drug only if their mood level is below this threshold. -->
@@ -886,8 +1030,14 @@
   <DrugUsageTipScheduled>Geplant\n\nBenutze diese Droge nach einem festgelegten Zeitplan, wenn bestimmte Bedingungen erfüllt sind.</DrugUsageTipScheduled>
 
   <!-- Food restriction management -->
-  <!-- EN: Food restriction -->
-  <FoodRestriction>Ernährungsplan</FoodRestriction>
+  <!-- EN: Food policies -->
+  <FoodPolicyTitle>TODO</FoodPolicyTitle>
+  <!-- EN: Create and manage templates for controlling what food items colony members can eat. -->
+  <FoodPolicyTip>TODO</FoodPolicyTip>
+  <!-- EN: Food policy -->
+  <FoodPolicy>TODO</FoodPolicy>
+  <!-- EN: Allow food -->
+  <AllowFood>TODO</AllowFood>
   <!-- EN: Lavish -->
   <FoodRestrictionLavish>Üppig</FoodRestrictionLavish>
   <!-- EN: Fine -->
@@ -900,31 +1050,79 @@
   <FoodRestrictionRaw>Roh</FoodRestrictionRaw>
   <!-- EN: Nothing -->
   <FoodRestrictionNothing>Nichts</FoodRestrictionNothing>
-  <!-- EN: Select food restriction -->
-  <SelectFoodRestriction>Plan auswählen...</SelectFoodRestriction>
-  <!-- EN: New food restriction -->
-  <NewFoodRestriction>Plan erstellen</NewFoodRestriction>
-  <!-- EN: Delete food restriction -->
-  <DeleteFoodRestriction>Plan löschen...</DeleteFoodRestriction>
-  <!-- EN: No food restriction selected -->
-  <NoFoodRestrictionSelected>Kein Ernährungsplan ausgewählt</NoFoodRestrictionSelected>
+  
+  <!-- Reading management -->
+  <!-- EN: Reading policies -->
+  <ReadingPolicyTitle>TODO</ReadingPolicyTitle>
+  <!-- EN: Create and manage templates for controlling which books colony members are allowed to read. -->
+  <ReadingPolicyTip>TODO</ReadingPolicyTip>
+  <!-- EN: Reading policy -->
+  <ReadingPolicy>TODO</ReadingPolicy>
+  <!-- EN: Reading policy is in use. -->
+  <ReadingPolicyInUse>TODO</ReadingPolicyInUse>
+
+  <!-- EN: Anything -->
+  <AllReadingPolicy>TODO</AllReadingPolicy>
+  <!-- EN: None -->
+  <NoneReadingPolicy>TODO</NoneReadingPolicy>
+  <!-- EN: Textbooks -->
+  <TextbookPolicy>TODO</TextbookPolicy>
+  <!-- EN: Schematics -->
+  <SchematicPolicy>TODO</SchematicPolicy>
+  <!-- EN: Novels -->
+  <NovelPolicy>TODO</NovelPolicy>
+  <!-- EN: Maps -->
+  <MapPolicy>TODO</MapPolicy>
 
   <!-- Medical settings -->
+  <!-- EN: Default medicine settings -->
+  <DefaultMedicineSettings>TODO</DefaultMedicineSettings>
+  <!-- EN: These medical settings are assigned to creatures when they first join a given group. You can manually assign a setting to an individual in their health tab.\n\nNote: If the creature joins a new group, they will always take the settings of that group, even if you previously assigned them a setting. -->
+  <DefaultMedicineSettingsDesc>TODO</DefaultMedicineSettingsDesc>
+  
   <!-- EN: Defaults -->
   <MedGroupDefaults>Standard</MedGroupDefaults>
-  <!-- EN: Colonist -->
-  <MedGroupColonist>Kolonist</MedGroupColonist>
-  <!-- EN: Imprisoned colonist -->
-  <MedGroupImprisonedColonist>Gefangener Kolonist</MedGroupImprisonedColonist>
-  <!-- EN: Colony animal -->
-  <MedGroupColonyAnimal>Tier der Kolonie</MedGroupColonyAnimal>
-  <!-- EN: Neutral animal -->
-  <MedGroupNeutralAnimal>Neutrales Tier</MedGroupNeutralAnimal>
-  <!-- EN: Neutral faction -->
-  <MedGroupNeutralFaction>Neutrale Fraktion</MedGroupNeutralFaction>
-  <!-- EN: Hostile faction -->
-  <MedGroupHostileFaction>Feindliche Fraktion</MedGroupHostileFaction>
   
+  <!-- EN: Colonists -->
+  <MedGroupColonists>TODO</MedGroupColonists>
+  <!-- EN: Free members of your colony -->
+  <MedGroupColonistsDesc>TODO</MedGroupColonistsDesc>
+  
+  <!-- EN: Prisoners -->
+  <MedGroupPrisoners>TODO</MedGroupPrisoners>
+  <!-- EN: Prisoners in your colony, regardless of faction. -->
+  <MedGroupPrisonersDesc>TODO</MedGroupPrisonersDesc>
+
+  <!-- EN: Tamed animals -->
+  <MedGroupTamedAnimals>TODO</MedGroupTamedAnimals>
+  <!-- EN: Animals which have been tamed by your colony. -->
+  <MedGroupTamedAnimalsDesc>TODO</MedGroupTamedAnimalsDesc>
+
+  <!-- EN: Friendly faction members -->
+  <MedGroupFriendlyFaction>TODO</MedGroupFriendlyFaction>
+  <!-- EN: Humans or animals who are part of a faction which is friendly with your faction (goodwill above 75). -->
+  <MedGroupFriendlyFactionDesc>TODO</MedGroupFriendlyFactionDesc>
+  
+  <!-- EN: Neutral faction members -->
+  <MedGroupNeutralFaction>Neutrale Fraktion</MedGroupNeutralFaction>
+  <!-- EN: Humans or animals who are part of a faction which is neutral with your faction (between -75 and 75 goodwill). -->
+  <MedGroupNeutralFactionDesc>TODO</MedGroupNeutralFactionDesc>
+
+  <!-- EN: Hostile faction members -->
+  <MedGroupHostileFaction>Feindliche Fraktion</MedGroupHostileFaction>
+  <!-- EN: Humans or animals who are part of a faction which is hostile with your faction (goodwill below -75). -->
+  <MedGroupHostileFactionDesc>TODO</MedGroupHostileFactionDesc>
+
+  <!-- EN: Other humans -->
+  <MedGroupNoFaction>TODO</MedGroupNoFaction>
+  <!-- EN: Humans who are not members of any faction. -->
+  <MedGroupNoFactionDesc>TODO</MedGroupNoFactionDesc>
+  
+  <!-- EN: Wildlife -->
+  <MedGroupWildlife>TODO</MedGroupWildlife>
+  <!-- EN: Animals and other creatures which are not members of any faction. -->
+  <MedGroupWildlifeDesc>TODO</MedGroupWildlifeDesc>
+
   <!-- Growing -->
   <!-- EN: {0} requires {1} skill in Growing to sow.\n\nNone of your non-downed growers have this skill, so this plant will not be sown. -->
   <NoGrowerCanPlant>{0} kann nur von Landwirten mit einer Fähigkeitsstufe von {1} oder höher angebaut werden.\n\nKeiner deiner arbeitsfähigen Kolonisten besitzt diese Fähigkeitsstufe; das heißt, dass diese Pflanze nicht angebaut werden kann.</NoGrowerCanPlant>
@@ -954,11 +1152,13 @@
   <ConfirmBanishPawnDialog_IndividualThoughts>Wenn {1_labelShort} verbannt wird, werden die folgenden Personen folgende Gedanken erhalten:</ConfirmBanishPawnDialog_IndividualThoughts>
 
   <!-- Send transport pods which are not completely loaded -->
-  <!-- EN: Pod group isn't completely loaded. {1_labelShort} is missing. Launch anyway? -->
-  <ConfirmSendNotCompletelyLoadedPods>Die Transportkapseln sind noch nicht fertig beladen. {1_labelShort} fehlt noch. Trotzdem starten?</ConfirmSendNotCompletelyLoadedPods>
+  <!-- EN: The following still need to be loaded -->
+  <ConfirmSendNotCompletelyLoadedLaunchable>TODO</ConfirmSendNotCompletelyLoadedLaunchable>
+  <!-- EN: Launch anyway? -->
+  <ConfirmSendLaunchAnyway>TODO</ConfirmSendLaunchAnyway>
 
   <!-- Settle near a faction base -->
-  <!-- EN: Since this location is within {0} tiles of another faction base, they will feel you are encroaching on their land and relations with those factions will worsen every {1} days.\n\nSettle here anyways? -->
+  <!-- EN: Since this location is within {0} tiles of another faction base, they will feel you are encroaching on their land and relations with those factions will worsen every {1} days. -->
   <ConfirmSettleNearFactionBase>Dieser Standort befindet sich in der Nähe einer Fraktionsbasis, die in einem Radius von {0} Feldern keine neuen Siedlungen duldet. Wenn du dich hier niederlässt, wird sich deine Beziehung zu dieser Fraktion alle {1} Tage verschlechtern, weil sie das Gefühl haben, als würdest du in ihr Land eindringen.\n\nTrotzdem hier siedeln?</ConfirmSettleNearFactionBase>
   
   <!-- Cleanup translation files -->
@@ -968,7 +1168,7 @@
   <ConfirmCleanupTranslationFiles_Confirm>Ja, ich habe ein Backup erstellt</ConfirmCleanupTranslationFiles_Confirm>
 
   <!-- Load transporters -->
-  <!-- EN: The caravan will be immobile if you send the pods to an empty tile. Continue anyway? -->
+  <!-- EN: The caravan will be immobile if you launch to an empty tile. Continue anyway? -->
   <TransportersCaravanWillBeImmobile>Die Karawane wird sich nicht bewegen können, wenn du die Kapseln auf ein leeres Feld schickst. Trotzdem fortfahren?</TransportersCaravanWillBeImmobile>
 
   <!-- Confirm cancel monument marker -->
@@ -976,6 +1176,8 @@
   <ConfirmCancelMonumentMarker>Willst du diese Denkmalmarkierung wirklich entfernen?</ConfirmCancelMonumentMarker>
 
   <!-- Abilities -->
+  <!-- EN: Cannot use {0} -->
+  <CannotUseAbility>TODO</CannotUseAbility>
   <!-- EN: Line of sight required -->
   <AbilityRequiresLOS>Freie Sicht erforderlich</AbilityRequiresLOS>
   <!-- EN: Neural heat gain -->
@@ -990,13 +1192,284 @@
   <AbilityCastingTime>Wirkzeit</AbilityCastingTime>
   <!-- EN: No line of sight to target. -->
   <AbilityCannotHitTarget>Keine freie Sicht auf das Ziel.</AbilityCannotHitTarget>
-  <!-- EN: {0} must target an empty area. -->
+  <!-- EN: Target is out of range. -->
+  <AbilityOutOfRange>TODO</AbilityOutOfRange>
+  <!-- EN: Can't reach the target. -->
+  <AbilityCannotReachTarget>TODO</AbilityCannotReachTarget>
+  <!-- EN: Not enough free space. -->
+  <AbilityNotEnoughFreeSpace>TODO</AbilityNotEnoughFreeSpace>
+  <!-- EN: Must target an empty area. -->
   <AbilityOccupiedCells>{0} muss einen leeren Bereich als Ziel haben.</AbilityOccupiedCells>
-  <!-- EN: {0} must target a walkable area. -->
+  <!-- EN: Must target a walkable area. -->
   <AbilityUnwalkable>{0} muss einen begehbaren Bereich als Ziel haben.</AbilityUnwalkable>
-  <!-- EN: {0} must target an unroofed area. -->
+  <!-- EN: Must target an unroofed area. -->
   <AbilityRoofed>{0} muss einen Bereich ohne Dach als Ziel haben.</AbilityRoofed>
-  <!-- EN: {0} is mentally broken. -->
+  <!-- EN: {0_labelShort} is mentally broken. -->
   <AbilityCantApplyToMentallyBroken>{0} ist übergeschnappt.</AbilityCantApplyToMentallyBroken>
+  <!-- EN: {0_labelShort} is not mentally broken. -->
+  <AbilityCanOnlyApplyToMentallyBroken>TODO</AbilityCanOnlyApplyToMentallyBroken>
+  <!-- EN: {0_labelShort} is not maddened. -->
+  <AbilityCanOnlyApplyToManhunter>TODO</AbilityCanOnlyApplyToManhunter>
+  <!-- EN: {0_labelShort} has scaria, which can only be treated medically. -->
+  <AbilityCantApplyToScaria>TODO</AbilityCantApplyToScaria>
+  <!-- EN: {0} doesn't work on the '{1}' mental state. -->
+  <AbilityDoesntWorkOnMentalState>TODO</AbilityDoesntWorkOnMentalState>
+  <!-- EN: {0_labelShort} has zero resistance. -->
+  <AbilityCantApplyNoResistance>TODO</AbilityCantApplyNoResistance>
+  <!-- EN: {0_labelShort} is downed. -->
+  <AbilityCantApplyDowned>TODO</AbilityCantApplyDowned>
+  <!-- EN: Cannot use: {0} is asexual. -->
+  <AbilityCantApplyOnAsexual>TODO</AbilityCantApplyOnAsexual>
+  <!-- EN: {PAWN_labelShort} has no healable injuries. -->
+  <AbilityCannotCastNoHealableInjury>TODO</AbilityCannotCastNoHealableInjury>
+  <!-- EN: {1_labelShort} is the wrong gender for {0_labelShort}. -->
+  <AbilityCantApplyWrongAttractionGender>TODO</AbilityCantApplyWrongAttractionGender>
+  <!-- EN: {0_labelShort} is too young. -->
+  <AbilityCantApplyTooYoung>TODO</AbilityCantApplyTooYoung>
+  <!-- EN: Cannot target a baby. -->
+  <AbilityCantApplyOnBaby>TODO</AbilityCantApplyOnBaby>
+  <!-- EN: Psyfocus cost per mental break intensity -->
+  <PsyfocusCostPerMentalBreakIntensity>TODO</PsyfocusCostPerMentalBreakIntensity>
+  <!-- EN: {0_labelShort} is already inspired. -->
+  <AbilityAlreadyInspired>TODO</AbilityAlreadyInspired>
+  <!-- EN: {0_labelShort} can't get an inspiration right now. -->
+  <AbilityCantGetInspiredNow>TODO</AbilityCantGetInspiredNow>
+  <!-- EN: {0_labelShort} must be of a different ideoligion than {1_labelShort}. -->
+  <AbilityMustBeNotSameIdeo>TODO</AbilityMustBeNotSameIdeo>
+  <!-- EN: {0_labelShort} must be of same ideoligion as {1_labelShort}. -->
+  <AbilityMustBeSameIdeo>TODO</AbilityMustBeSameIdeo>
+  <!-- EN: {0_labelShort} must be sick or injured. -->
+  <AbilityMustBeSickOrInjured>TODO</AbilityMustBeSickOrInjured>
+  <!-- EN: {0} can only counsel {1}s. -->
+  <AbilityMustBeSameIdeoCounsel>TODO</AbilityMustBeSameIdeoCounsel>
+  <!-- EN: {0_labelShort} is already considered guilty. -->
+  <AbilityMustBeNotGuilty>TODO</AbilityMustBeNotGuilty>
+  <!-- EN: Must target a human. -->
+  <AbilityMustBeHuman>TODO</AbilityMustBeHuman>
+  <!-- EN: Must target a non-wild human. -->
+  <AbilityMustBeHumanNonWild>TODO</AbilityMustBeHumanNonWild>
+  <!-- EN: Must target an animal. -->
+  <AbilityMustBeAnimal>TODO</AbilityMustBeAnimal>
+  <!-- EN: {0_labelShort} is unconscious. -->
+  <AbilityCantApplyUnconscious>TODO</AbilityCantApplyUnconscious>
+  <!-- EN: {0_labelShort} is asleep. -->
+  <AbilityCantApplyAsleep>TODO</AbilityCantApplyAsleep>
+  <!-- EN: This tile is impassable. -->
+  <AbilityWorldTileImpassable>TODO</AbilityWorldTileImpassable>
+  <!-- EN: Skip to random ally -->
+  <AbilitySkipToRandomAlly>TODO</AbilitySkipToRandomAlly>
+  <!-- EN: Skip to join caravan -->
+  <AbilitySkipToJoinCaravan>TODO</AbilitySkipToJoinCaravan>
+  <!-- EN: Need ally at target for navigation -->
+  <AbilityNeedAllyToSkip>TODO</AbilityNeedAllyToSkip>
+  <!-- EN: No chunks to skip. -->
+  <AbilityNoChunkToSkip>TODO</AbilityNoChunkToSkip>
+  <!-- EN: Induce psychic love in -->
+  <PsychicLoveInduceIn>TODO</PsychicLoveInduceIn>
+  <!-- EN: Psychic love for -->
+  <PsychicLoveFor>TODO</PsychicLoveFor>
+  <!-- EN: If you skip {PAWN_labelShort} to another map or a caravan, the associated quest will fail and {PAWN_pronoun} will leave immediately.\n\nDo you really want to farskip {PAWN_labelShort}? -->
+  <FarskipConfirmTeleportingLodger>TODO</FarskipConfirmTeleportingLodger>
   
+  <!-- EN: minor -->
+  <MentalBreakIntensityMinor>TODO</MentalBreakIntensityMinor>
+  <!-- EN: major -->
+  <MentalBreakIntensityMajor>TODO</MentalBreakIntensityMajor>
+  <!-- EN: extreme -->
+  <MentalBreakIntensityExtreme>TODO</MentalBreakIntensityExtreme>
+
+  <!-- Auto slaughter -->
+  <!-- EN: Animal -->
+  <AutoSlaugtherHeaderColLabel>TODO</AutoSlaugtherHeaderColLabel>
+  <!-- EN: Current -->
+  <AutoSlaugtherHeaderColCurrent>TODO</AutoSlaugtherHeaderColCurrent>
+  <!-- EN: Max -->
+  <AutoSlaugtherHeaderColMax>TODO</AutoSlaugtherHeaderColMax>
+  <!-- EN: Total -->
+  <AutoSlaugtherHeaderColTotal>TODO</AutoSlaugtherHeaderColTotal>
+  <!-- EN: Other -->
+  <AutoSlaugtherHeaderColOther>TODO</AutoSlaugtherHeaderColOther> <!-- this is the count of the "cannot-auto-slaughter" animals -->
+  <!-- EN: Colonists first slaughter non-pregnant animals in order from oldest to youngest, then pregnant animals from most recent to least recent pregnancy. -->
+  <AutoSlaugtherTip>TODO</AutoSlaugtherTip>
+  <!-- EN: Male adult -->
+  <AnimalMaleAdult>TODO</AnimalMaleAdult>
+  <!-- EN: Male young -->
+  <AnimalMaleYoung>TODO</AnimalMaleYoung>
+  <!-- EN: Female adult -->
+  <AnimalFemaleAdult>TODO</AnimalFemaleAdult>
+  <!-- EN: Female young -->
+  <AnimalFemaleYoung>TODO</AnimalFemaleYoung>
+  <!-- EN: Pregnant -->
+  <AnimalPregnant>TODO</AnimalPregnant>
+  <!-- EN: Bonded -->
+  <AnimalBonded>TODO</AnimalBonded>
+  <!-- EN: Slaughter -->
+  <AllowSlaughter>TODO</AllowSlaughter>
+
+  <!-- EN: The animal to be automatically slaughtered. -->
+  <AutoSlaugtherHeaderTooltipLabel>TODO</AutoSlaugtherHeaderTooltipLabel>
+  <!-- EN: The current number of animals in the colony, both male and female. -->
+  <AutoSlaugtherHeaderTooltipCurrentTotal>TODO</AutoSlaugtherHeaderTooltipCurrentTotal>
+  <!-- EN: The maximum number of animals in the colony, both male and female.\n\nHandlers will automatically slaughter any extras. -->
+  <AutoSlaugtherHeaderTooltipMaxTotal>TODO</AutoSlaugtherHeaderTooltipMaxTotal>
+  <!-- EN: The current number of males of breeding age in the colony. -->
+  <AutoSlaugtherHeaderTooltipCurrentMales>TODO</AutoSlaugtherHeaderTooltipCurrentMales>
+  <!-- EN: The current number of baby and juvenile males in the colony. -->
+  <AutoSlaughterHeaderTooltipCurrentMalesYoung>TODO</AutoSlaughterHeaderTooltipCurrentMalesYoung>
+  <!-- EN: The maximum number of males of breeding age in the colony.\n\nHandlers will automatically slaughter any extras. -->
+  <AutoSlaugtherHeaderTooltipMaxMales>TODO</AutoSlaugtherHeaderTooltipMaxMales>
+  <!-- EN: The maximum number of baby and juvenile males in the colony.\n\nHandlers will automatically slaughter any extras. -->
+  <AutoSlaughterHeaderTooltipMaxMalesYoung>TODO</AutoSlaughterHeaderTooltipMaxMalesYoung>
+  <!-- EN: The current number of females of breeding age in the colony. -->
+  <AutoSlaugtherHeaderTooltipCurrentFemales>TODO</AutoSlaugtherHeaderTooltipCurrentFemales>
+  <!-- EN: The current number of baby and juvenile females in the colony. -->
+  <AutoSlaugtherHeaderTooltipCurrentFemalesYoung>TODO</AutoSlaugtherHeaderTooltipCurrentFemalesYoung>
+  <!-- EN: The maximum number of females in the colony.\n\nHandlers will automatically slaughter any extras. -->
+  <AutoSlaugtherHeaderTooltipMaxFemales>TODO</AutoSlaugtherHeaderTooltipMaxFemales>
+  <!-- EN: The maximum number of baby and juvenile females in the colony.\n\nHandlers will automatically slaughter any extras. -->
+  <AutoSlaughterHeaderTooltipMaxFemalesYoung>TODO</AutoSlaughterHeaderTooltipMaxFemalesYoung>
+  <!-- EN: The current number of pregnant animals in the colony. -->
+  <AutoSlaughterHeaderTooltipCurrentPregnant>TODO</AutoSlaughterHeaderTooltipCurrentPregnant>
+  <!-- EN: Allow pregnant animals to be slaughtered along with other females of the same species. -->
+  <AutoSlaughterHeaderTooltipAllowSlaughterPregnant>TODO</AutoSlaughterHeaderTooltipAllowSlaughterPregnant>
+  <!-- EN: The current number of bonded animals in the colony. -->
+  <AutoSlaughterHeaderTooltipCurrentBonded>TODO</AutoSlaughterHeaderTooltipCurrentBonded>
+  <!-- EN: Allow bonded animals to be slaughtered. -->
+  <AutoSlaughterHeaderTooltipAllowSlaughterBonded>TODO</AutoSlaughterHeaderTooltipAllowSlaughterBonded>
+
+  <!-- EN: Click to set an animal count limit. -->
+  <AutoSlaughterTooltipSetLimit>TODO</AutoSlaughterTooltipSetLimit>
+
+  <!-- Room requirements -->
+  <!-- EN: no beds allowed -->
+  <RoomRequirementNoBeds>TODO</RoomRequirementNoBeds>
+  <!-- EN: room area: {0} tiles -->
+  <RoomRequirementArea>TODO</RoomRequirementArea>
+  <!-- EN: room impressiveness -->
+  <RoomRequirementImpressiveness>TODO</RoomRequirementImpressiveness>
+  <!-- EN: all floored -->
+  <RoomRequirementAllFloored>TODO</RoomRequirementAllFloored>
+  <!-- EN: all braziers must be lit -->
+  <RoomRequirementAllBraziersMustBeLit>TODO</RoomRequirementAllBraziersMustBeLit>
+  <!-- EN: all fine floored -->
+  <RoomRequirementAllFineFloored>TODO</RoomRequirementAllFineFloored>
+  <!-- EN: no work facilities allowed -->
+  <RoomRequirementNoProductionFacilities>TODO</RoomRequirementNoProductionFacilities>
+  <!-- EN: no altars allowed -->
+  <RoomRequirementNoAltars>TODO</RoomRequirementNoAltars>
+
+  <!-- EN: Lifestage max food factor -->
+  <LifeStageMaxFood>TODO</LifeStageMaxFood>
+
+  <!-- EN: Expand all -->
+  <ExpandAllCategories>TODO</ExpandAllCategories>
+  <!-- EN: Collapse all -->
+  <CollapseAllCategories>TODO</CollapseAllCategories>
+
+  <!-- EN: Dye can be farmed from tinctoria or purchased from traders. -->
+  <TooltipDyeExplanation>TODO</TooltipDyeExplanation>
+
+  <!-- EN: Zoom range {0} -->
+  <ZoomRange>TODO</ZoomRange>
+
+  <!-- Color picker -->
+  <!-- EN: color temperature -->
+  <ColorTemperature>TODO</ColorTemperature>
+  <!-- EN: choose a color -->
+  <ChooseAColor>TODO</ChooseAColor>
+  <!-- EN: red -->
+  <Red>TODO</Red>
+  <!-- EN: green -->
+  <Green>TODO</Green>
+  <!-- EN: blue -->
+  <Blue>TODO</Blue>
+  <!-- EN: hue -->
+  <Hue>TODO</Hue>
+  <!-- EN: sat -->
+  <Saturation>TODO</Saturation>
+  <!-- EN: value -->
+  <ColorValue>TODO</ColorValue>
+  <!-- EN: darklight -->
+  <Darklight>TODO</Darklight>
+  <!-- EN: not darklight -->
+  <NotDarklight>TODO</NotDarklight>
+  <!-- EN: current color -->
+  <CurrentColor>TODO</CurrentColor>
+  <!-- EN: old color -->
+  <OldColor>TODO</OldColor>
+  <!-- EN: Copy color -->
+  <CommandCopyColorLabel>TODO</CommandCopyColorLabel>
+  <!-- EN: Copy the current color to the clipboard. -->
+  <CommandCopyColorDesc>TODO</CommandCopyColorDesc>
+  <!-- EN: Paste color -->
+  <CommandPasteColorLabel>TODO</CommandPasteColorLabel>
+  <!-- EN: Overwrite the color with the color in the clipboard. -->
+  <CommandPasteColorDesc>TODO</CommandPasteColorDesc>
+  <!-- EN: The clipboard does not contain a valid color. -->
+  <ClipboardInvalidColor>TODO</ClipboardInvalidColor>
+  <!-- EN: Color copied to clipboard. -->
+  <ColorCopiedSuccessfully>TODO</ColorCopiedSuccessfully>
+  <!-- EN: Updated color from the clipboard. -->
+  <ColorPastedSuccessfully>TODO</ColorPastedSuccessfully>
+  <!-- EN: Change to normal light -->
+  <ToggleDarklightOff>TODO</ToggleDarklightOff>
+  <!-- EN: Change the light color to its normal color. -->
+  <ToggleDarklightOffDesc>TODO</ToggleDarklightOffDesc>
+  <!-- EN: Change to darklight -->
+  <ToggleDarklightOn>TODO</ToggleDarklightOn>
+  <!-- EN: Change the light color to darklight. -->
+  <ToggleDarklightOnDesc>TODO</ToggleDarklightOnDesc>
+  <!-- EN: Choose a color by setting the color temperature. Note: This only affects visual color, not heat output. -->
+  <ColorTemperatureTooltip>TODO</ColorTemperatureTooltip>
+
+  <!-- EN: {0_labelShort} is psychically deaf. -->
+  <CannotShootPawnIsPsychicallyDeaf>TODO</CannotShootPawnIsPsychicallyDeaf>
+
+  <!-- EN: Search the current map. -->
+  <SearchTheMap>TODO</SearchTheMap>
+  <!-- EN: Search the current map for items, buildings, people, animals, plants, and more. -->
+  <SearchTheMapDesc>TODO</SearchTheMapDesc>
+  <!-- EN: Search the world -->
+  <SearchTheWorld>TODO</SearchTheWorld>
+  <!-- EN: Search the world for specific features, landmarks, quests, or settlements. -->
+  <SearchTheWorldDesc>TODO</SearchTheWorldDesc>
+  <!-- EN: {0} results found -->
+  <MapSearchResults>TODO</MapSearchResults>
+  <!-- EN: 1 result found -->
+  <MapSearchResultSingular>TODO</MapSearchResultSingular>
+  <!-- EN: Searching -->
+  <Searching>TODO</Searching>
+
+  <!-- UNUSED -->
+  <MapTemperatureDangerWarning>Warnung: Du wirst in einer eisigen Umgebung landen. Die Chance, dort zu überleben, ist ziemlich gering oder nahezu Null. Wähle einen anderen Ort oder eine andere Jahreszeit, wenn du dich nicht dieser extremen Herausforderung stellen willst.</MapTemperatureDangerWarning>
+  <BillRequiresNutrition>Benötigt {0} Nahrung</BillRequiresNutrition>
+  <AnimalFilthRate>Tierverschmutzungsrate</AnimalFilthRate>
+  <AnimalFilthRateExplanation>Tiere erzeugen Schmutz, wenn sie auf künstlichem Boden herumlaufen.\n\nDieser Wert repräsentiert die durchschnittliche Menge solchen Schmutzes pro {0} Zellen, über die diese Kreatur läuft.\n\nGrößere oder weniger haustierähnliche Tiere erzeugen mehr Schmutz.</AnimalFilthRateExplanation>
+  <CaravanPawnIsUnreachable>{1_labelShort} ist für keinen der zugewiesenen Kolonisten erreichbar.</CaravanPawnIsUnreachable>
+  <Outfit>Outfit</Outfit>
+  <SelectOutfit>Outfit auswählen...</SelectOutfit>
+  <NewOutfit>Outfit erstellen</NewOutfit>
+  <DeleteOutfit>Outfit löschen...</DeleteOutfit>
+  <NoOutfitSelected>Kein Outfit ausgewählt</NoOutfitSelected>
+  <SelectDrugPolicy>Richtlinie auswählen...</SelectDrugPolicy>
+  <NewDrugPolicy>Richtlinie erstellen</NewDrugPolicy>
+  <DeleteDrugPolicy>Richtlinie löschen...</DeleteDrugPolicy>
+  <SocialDrugs>Soziale Drogen</SocialDrugs>
+  <NoDrugs>Keine Drogen</NoDrugs>
+  <OneDrinkPerDay>Ein Getränk pro Tag</OneDrinkPerDay>
+  <Unrestricted>Uneingeschränkt</Unrestricted>
+  <NoDrugPolicySelected>Keine Drogenrichtlinie ausgewählt</NoDrugPolicySelected>
+  <DrugUsageColumnLabel>Nutzung</DrugUsageColumnLabel>
+  <DrugUsageColumnDesc>Wie die Droge verwendet werden darf.</DrugUsageColumnDesc>
+  <FoodRestriction>Ernährungsplan</FoodRestriction>
+  <SelectFoodRestriction>Plan auswählen...</SelectFoodRestriction>
+  <NewFoodRestriction>Plan erstellen</NewFoodRestriction>
+  <DeleteFoodRestriction>Plan löschen...</DeleteFoodRestriction>
+  <NoFoodRestrictionSelected>Kein Ernährungsplan ausgewählt</NoFoodRestrictionSelected>
+  <MedGroupColonist>Kolonist</MedGroupColonist>
+  <MedGroupImprisonedColonist>Gefangener Kolonist</MedGroupImprisonedColonist>
+  <MedGroupColonyAnimal>Tier der Kolonie</MedGroupColonyAnimal>
+  <MedGroupNeutralAnimal>Neutrales Tier</MedGroupNeutralAnimal>
+  <ConfirmSendNotCompletelyLoadedPods>Die Transportkapseln sind noch nicht fertig beladen. {1_labelShort} fehlt noch. Trotzdem starten?</ConfirmSendNotCompletelyLoadedPods>
+
 </LanguageData>
